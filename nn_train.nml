@@ -1,0 +1,24 @@
+&NN_NML
+num_filter=12
+kernel_size=3
+num_levs=5
+size_fn=4
+learning_rate=3e-4
+num_epochs=100
+
+ntimes_input=5
+input_channels=75
+
+ntimes_output=1
+output_channels=3
+num_batch=256
+
+/
+&PRE_PROC_NML
+select_num=512
+tropical_ratio= 0.5
+subtrop_ratio = 0.25
+polar_ratio   = 0.25
+
+
+/
